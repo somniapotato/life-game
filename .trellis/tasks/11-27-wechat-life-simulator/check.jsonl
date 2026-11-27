@@ -1,0 +1,5 @@
+{"file": ".trellis/tasks/11-27-wechat-life-simulator/research/reference-analysis.md", "reason": "对照验收：抽签权重、人生阶段、死亡与结果页是否覆盖参考机制。"}
+{"file": ".trellis/spec/frontend/miniprogram-guidelines.md", "reason": "检查原生小程序、确定性、数据管线、样式隔离、存档与分享是否符合项目约定。"}
+{"file": ".trellis/spec/frontend/quality-guidelines.md", "reason": "检查小程序页面质量、性能与可访问性基线。"}
+{"file": ".trellis/spec/guides/cross-layer-thinking-guide.md", "reason": "检查引擎状态、存档 schema、页面渲染之间是否有契约漂移。"}
+{"file": ".trellis/spec/frontend/type-safety.md", "reason": "检查 strict TS、事件效果与存档版本的类型安全。"}

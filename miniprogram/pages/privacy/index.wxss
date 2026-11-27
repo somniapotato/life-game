@@ -1,0 +1,46 @@
+.privacy-page {
+  padding-top: 26rpx;
+}
+
+.head {
+  margin-bottom: 26rpx;
+}
+
+.title {
+  display: block;
+  margin-top: 10rpx;
+  font-size: 54rpx;
+}
+
+.subtitle {
+  display: block;
+  margin-top: 12rpx;
+}
+
+.section {
+  margin-bottom: 20rpx;
+}
+
+.section-title {
+  display: block;
+  font-size: 30rpx;
+  font-weight: 600;
+  margin-bottom: 12rpx;
+}
+
+.body {
+  display: block;
+  font-size: 26rpx;
+  line-height: 1.78;
+  color: var(--ink-soft);
+}
+
+.updated {
+  display: block;
+  text-align: center;
+  margin: 18rpx 0;
+}
+
+.back {
+  margin-bottom: 30rpx;
+}

@@ -1,0 +1,23 @@
+<block wx:if="{{visible}}">
+  <view class="sheet-mask"></view>
+  <view class="sheet">
+    <view class="sheet-handle"></view>
+    <text class="eyebrow">你 {{age}} 岁了</text>
+    <text class="sheet-title serif">留一句话给现在的自己</text>
+    <textarea
+      class="reflection-input"
+      maxlength="200"
+      placeholder="可以写，也可以跳过"
+      placeholder-class="reflection-placeholder"
+      value="{{text}}"
+      adjust-position
+      show-confirm-bar="{{false}}"
+      bindinput="onInput"
+    ></textarea>
+    <view class="actions">
+      <button class="btn btn-ghost" bindtap="onSkip">跳过</button>
+      <button class="btn btn-primary" bindtap="onSubmit">记下</button>
+    </view>
+    <text class="fine">这句话只保存在你的手机上。</text>
+  </view>
+</block>

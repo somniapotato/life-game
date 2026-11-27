@@ -1,0 +1,366 @@
+.game-page {
+  padding-top: 24rpx;
+}
+
+.game-top {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+}
+
+.age-row {
+  display: flex;
+  align-items: baseline;
+  gap: 8rpx;
+}
+
+.age-num {
+  font-size: 92rpx;
+  line-height: 1;
+  font-weight: 600;
+  letter-spacing: -0.03em;
+}
+
+.age-unit {
+  font-size: 26rpx;
+  color: var(--muted);
+}
+
+.year-line {
+  display: block;
+  margin-top: 6rpx;
+  font-size: 24rpx;
+  color: var(--ink-soft);
+}
+
+.controls {
+  display: flex;
+  gap: 12rpx;
+  padding-top: 16rpx;
+}
+
+.ctrl {
+  min-width: 92rpx;
+  height: 62rpx;
+  padding: 0 20rpx;
+  border: 1rpx solid var(--line);
+  border-radius: 999rpx;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 24rpx;
+  color: var(--ink-soft);
+  background: var(--paper-2);
+}
+
+.ctrl:active {
+  background: var(--paper-3);
+}
+
+.pace-line {
+  margin: 6rpx 0 20rpx;
+}
+
+.scene-card {
+  position: relative;
+  border-radius: 30rpx;
+  overflow: hidden;
+  border: 1rpx solid var(--line);
+  box-shadow: var(--shadow);
+  margin-bottom: 24rpx;
+}
+
+.scene-box {
+  display: block;
+  width: 100%;
+  height: 340rpx;
+}
+
+.scene-caption {
+  position: absolute;
+  left: 20rpx;
+  bottom: 18rpx;
+  display: flex;
+  gap: 10rpx;
+}
+
+.scene-caption .tag {
+  background: rgba(251, 247, 239, 0.82);
+  backdrop-filter: blur(4px);
+}
+
+.passport {
+  margin-bottom: 20rpx;
+}
+
+.passport-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 18rpx;
+}
+
+.seed {
+  font-size: 19rpx;
+  letter-spacing: 0.12em;
+  color: var(--muted);
+}
+
+.passport-main {
+  display: flex;
+  align-items: center;
+  gap: 24rpx;
+}
+
+.passport-mark {
+  width: 104rpx;
+  height: 104rpx;
+  border-radius: 20rpx;
+  background: var(--ink);
+  color: var(--paper-2);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 26rpx;
+  letter-spacing: 0.08em;
+  flex: none;
+}
+
+.passport-info {
+  display: flex;
+  flex-direction: column;
+  gap: 4rpx;
+}
+
+.passport-name {
+  font-size: 38rpx;
+  font-weight: 600;
+  line-height: 1.2;
+}
+
+.stats-card {
+  margin-bottom: 26rpx;
+}
+
+.focus-block {
+  margin-bottom: 26rpx;
+}
+
+.section-title {
+  display: block;
+  font-size: 30rpx;
+  font-weight: 600;
+  margin-bottom: 16rpx;
+}
+
+.focus-scroll {
+  white-space: nowrap;
+  width: 100%;
+}
+
+.focus-chip {
+  display: inline-flex;
+  flex-direction: column;
+  gap: 4rpx;
+  min-width: 168rpx;
+  padding: 18rpx 22rpx;
+  margin-right: 14rpx;
+  border: 1rpx solid var(--line);
+  border-radius: 20rpx;
+  background: var(--paper-2);
+  white-space: normal;
+  vertical-align: top;
+}
+
+.focus-chip.active {
+  background: var(--ink);
+  border-color: var(--ink);
+  color: var(--paper-2);
+}
+
+.focus-label {
+  font-size: 26rpx;
+  font-weight: 600;
+}
+
+.focus-detail {
+  font-size: 19rpx;
+  color: var(--muted);
+  line-height: 1.4;
+}
+
+.focus-chip.active .focus-detail {
+  color: rgba(251, 247, 239, 0.68);
+}
+
+.finance {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20rpx 24rpx;
+  margin-bottom: 26rpx;
+}
+
+.fin-item {
+  display: flex;
+  flex-direction: column;
+  gap: 4rpx;
+}
+
+.lbl {
+  font-size: 20rpx;
+  letter-spacing: 0.08em;
+  color: var(--muted);
+}
+
+.val {
+  font-size: 30rpx;
+  font-weight: 600;
+}
+
+.family-block {
+  margin-bottom: 26rpx;
+}
+
+.family-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 14rpx;
+}
+
+.family-item {
+  min-width: 150rpx;
+  padding: 16rpx 20rpx;
+  border: 1rpx solid var(--line);
+  border-radius: 18rpx;
+  background: var(--paper-2);
+  display: flex;
+  flex-direction: column;
+  gap: 2rpx;
+}
+
+.family-name {
+  font-size: 25rpx;
+  font-weight: 600;
+}
+
+.record-block {
+  margin-bottom: 40rpx;
+}
+
+.record {
+  display: flex;
+  align-items: flex-start;
+  gap: 14rpx;
+  padding: 16rpx 0;
+  border-top: 1rpx solid var(--line);
+}
+
+.record-age {
+  width: 52rpx;
+  flex: none;
+  font-size: 20rpx;
+  color: var(--muted);
+  padding-top: 4rpx;
+}
+
+.record-icon {
+  width: 34rpx;
+  flex: none;
+  text-align: center;
+  color: var(--ink-soft);
+  font-size: 22rpx;
+  padding-top: 2rpx;
+}
+
+.record-icon.bad {
+  color: var(--danger);
+}
+
+.record-icon.milestone {
+  color: var(--gold);
+}
+
+.record-text {
+  flex: 1;
+  font-size: 24rpx;
+  line-height: 1.58;
+  color: var(--ink-soft);
+}
+
+.death {
+  min-height: 80vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 60rpx 20rpx;
+}
+
+.death-row {
+  display: flex;
+  align-items: baseline;
+  gap: 10rpx;
+  margin: 18rpx 0 6rpx;
+}
+
+.death-age {
+  font-size: 150rpx;
+  line-height: 1;
+  font-weight: 600;
+  letter-spacing: -0.04em;
+}
+
+.death-unit {
+  font-size: 34rpx;
+  color: var(--muted);
+}
+
+.death-line {
+  font-size: 26rpx;
+  color: var(--ink-soft);
+}
+
+.death-moments {
+  width: 100%;
+  margin: 48rpx 0 32rpx;
+  padding: 28rpx 26rpx;
+  border: 1rpx solid var(--line);
+  border-radius: 24rpx;
+  background: var(--paper-2);
+  display: flex;
+  flex-direction: column;
+  gap: 20rpx;
+  text-align: left;
+}
+
+.death-moment {
+  display: flex;
+  gap: 18rpx;
+  align-items: flex-start;
+}
+
+.dm-age {
+  flex: none;
+  width: 80rpx;
+  font-size: 22rpx;
+  color: var(--accent);
+  padding-top: 2rpx;
+}
+
+.dm-text {
+  flex: 1;
+  font-size: 23rpx;
+  line-height: 1.55;
+  color: var(--ink-soft);
+}
+
+.death .btn {
+  margin-top: 12rpx;
+}
+
+.scene-comp {
+  display: block;
+  width: 100%;
+  height: 100%;
+}

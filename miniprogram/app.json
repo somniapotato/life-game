@@ -1,0 +1,26 @@
+{
+  "pages": [
+    "pages/home/index",
+    "pages/draw/index",
+    "pages/game/index",
+    "pages/result/index",
+    "pages/data/index",
+    "pages/about/index",
+    "pages/privacy/index"
+  ],
+  "window": {
+    "navigationBarBackgroundColor": "#f4efe6",
+    "navigationBarTextStyle": "black",
+    "navigationBarTitleText": "另一种人生",
+    "backgroundColor": "#f4efe6",
+    "backgroundTextStyle": "dark"
+  },
+  "style": "v2",
+  "sitemapLocation": "sitemap.json",
+  "lazyCodeLoading": "requiredComponents",
+  "permission": {
+    "scope.writePhotosAlbum": {
+      "desc": "用于把你的分享图保存到相册"
+    }
+  }
+}

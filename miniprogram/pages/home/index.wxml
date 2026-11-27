@@ -1,0 +1,140 @@
+<view class="page home">
+  <view class="hero fade-in">
+    <view class="brand-row">
+      <text class="brand serif">另一种人生</text>
+      <text class="eyebrow">ANOTHER LIFE</text>
+    </view>
+    <text class="hero-title serif">如果重新出生一次，你会落在哪里？</text>
+    <text class="hero-sub">按真实出生数抽一个国家，从 0 岁走到人生终点。</text>
+  </view>
+
+  <view class="world-card fade-in">
+    <view class="world-canvas">
+      <globe class="globe-comp" dots="{{dots}}" animate="{{true}}" />
+    </view>
+    <view class="world-meta">
+      <view class="world-item">
+        <text class="world-num numeric">{{birthsTotal}}</text>
+        <text class="world-label">2026 年预计出生</text>
+      </view>
+      <view class="world-item">
+        <text class="world-num numeric">{{countryCount}}</text>
+        <text class="world-label">国家 / 地区</text>
+      </view>
+      <view class="world-item">
+        <text class="world-num numeric">{{coverage}}</text>
+        <text class="world-label">出生覆盖</text>
+      </view>
+    </view>
+  </view>
+
+  <view class="card settings fade-in">
+    <view class="setting-head">
+      <text class="section-title serif">抽签设置</text>
+      <text class="fine">同一次抽签可以复现</text>
+    </view>
+
+    <view class="setting-block">
+      <view class="row-between">
+        <text class="setting-label">出生时代</text>
+        <text class="fine">影响出生权重与预期寿命</text>
+      </view>
+      <view class="chips">
+        <view
+          class="chip {{era === item.key ? 'active' : ''}}"
+          wx:for="{{eraOptions}}"
+          wx:key="key"
+          data-key="{{item.key}}"
+          bindtap="onEra"
+        >
+          <text>{{item.label}}</text>
+          <text class="chip-sub">{{item.sub}}</text>
+        </view>
+      </view>
+    </view>
+
+    <view class="setting-block">
+      <view class="row-between">
+        <text class="setting-label">抽取权重</text>
+        <text class="fine">按出生数更接近真实概率</text>
+      </view>
+      <view class="chips">
+        <view
+          class="chip {{weighting === item.key ? 'active' : ''}}"
+          wx:for="{{weightingOptions}}"
+          wx:key="key"
+          data-key="{{item.key}}"
+          bindtap="onWeighting"
+        >{{item.label}}</view>
+      </view>
+    </view>
+
+    <view class="setting-block">
+      <view class="row-between">
+        <text class="setting-label">一次人生</text>
+        <text class="fine">只影响推进速度，不影响结果</text>
+      </view>
+      <view class="chips">
+        <view
+          class="chip {{minutes === item.value ? 'active' : ''}}"
+          wx:for="{{minutesOptions}}"
+          wx:key="value"
+          data-value="{{item.value}}"
+          bindtap="onMinutes"
+        >{{item.label}}</view>
+      </view>
+    </view>
+
+    <view class="setting-block">
+      <view class="row-between">
+        <text class="setting-label">你的真实出生国</text>
+        <text class="fine">可选，只用于对照</text>
+      </view>
+      <picker mode="selector" range="{{originNames}}" value="{{originIndex}}" bindchange="onOriginChange">
+        <view class="picker">
+          <text>{{originNames[originIndex]}}</text>
+          <text class="picker-arrow">⌄</text>
+        </view>
+      </picker>
+    </view>
+  </view>
+
+  <button class="btn btn-primary cta" bindtap="start">抽一个出生地</button>
+  <button class="btn btn-ghost share-entry" open-type="share">把这个模拟器发给朋友</button>
+
+  <view wx:if="{{save}}" class="card save-card fade-in" bindtap="resume">
+    <view class="save-main">
+      <text class="eyebrow">继续上一段人生</text>
+      <text class="save-name serif">{{save.name}} · {{save.country}}</text>
+      <text class="fine">{{save.year}} 年 · {{save.age}} 岁</text>
+    </view>
+    <text class="save-arrow">→</text>
+  </view>
+
+  <view class="card top-card fade-in">
+    <view class="row-between top-head">
+      <text class="section-title serif">最容易落在哪里</text>
+      <text class="text-link" bindtap="goData">全部数据 →</text>
+    </view>
+    <view class="top-row" wx:for="{{top}}" wx:key="iso">
+      <text class="rank numeric">{{item.rank}}</text>
+      <view class="top-main">
+        <view class="row-between">
+          <text class="top-name">{{item.name}}</text>
+          <text class="top-pct numeric">{{item.probability}}</text>
+        </view>
+        <view class="track">
+          <view class="fill" style="width: {{item.bar}}%;"></view>
+        </view>
+      </view>
+    </view>
+  </view>
+
+  <view class="links">
+    <text bindtap="goData">数据与方法</text>
+    <text class="dot">·</text>
+    <text bindtap="goAbout">关于这个模拟器</text>
+  </view>
+  <text class="fine footer">数据：UN WPP 2024 / World Bank WDI · {{dataVersion}}</text>
+  <text class="fine footer">每段人生都是虚构，不是对真实命运的预测。</text>
+</view>

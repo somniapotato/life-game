@@ -1,0 +1,108 @@
+<view class="page data-page">
+  <view class="head fade-in">
+    <text class="eyebrow">数据</text>
+    <text class="title serif">出生的概率</text>
+    <text class="subtitle">每个新生儿拥有相同的抽取概率。出生数越多的国家，被抽中的次数越多。</text>
+  </view>
+
+  <view class="card-flat totals fade-in">
+    <view class="total">
+      <text class="lbl">纳入出生</text>
+      <text class="val numeric">{{totals.included}}</text>
+    </view>
+    <view class="total">
+      <text class="lbl">全球出生</text>
+      <text class="val numeric">{{totals.world}}</text>
+    </view>
+    <view class="total">
+      <text class="lbl">覆盖率</text>
+      <text class="val numeric">{{totals.coverage}}</text>
+    </view>
+  </view>
+
+  <view class="chips fade-in">
+    <view
+      class="chip {{year === item ? 'active' : ''}}"
+      wx:for="{{years}}"
+      wx:key="*this"
+      data-year="{{item}}"
+      bindtap="onYear"
+    >{{item}}</view>
+  </view>
+
+  <view class="card-flat fade-in">
+    <text class="section-title serif">最容易落在哪里</text>
+    <view class="top-row" wx:for="{{top}}" wx:key="rank">
+      <text class="rank numeric">{{item.rank}}</text>
+      <view class="top-main">
+        <view class="row-between">
+          <text class="top-name">{{item.name}}</text>
+          <text class="top-pct numeric">{{item.probability}}</text>
+        </view>
+        <view class="track"><view class="fill" style="width: {{item.bar}}%;"></view></view>
+      </view>
+    </view>
+  </view>
+
+  <view class="card-flat fade-in">
+    <view class="row-between">
+      <text class="section-title serif">全部国家 / 地区</text>
+      <text class="fine">{{list.length}} 个</text>
+    </view>
+    <input
+      class="search"
+      placeholder="搜索国家或 ISO 代码"
+      placeholder-class="search-placeholder"
+      value="{{query}}"
+      bindinput="onSearch"
+      confirm-type="search"
+    />
+    <scroll-view scroll-y class="country-list">
+      <view class="country-row" wx:for="{{filtered}}" wx:key="iso" data-iso="{{item.iso}}" bindtap="onSelect">
+        <view class="country-left">
+          <text class="country-name">{{item.name}}</text>
+          <text class="country-iso">{{item.iso}}</text>
+        </view>
+        <view class="country-right">
+          <text class="country-birth numeric">{{item.births}}</text>
+          <text class="fine">{{item.probability}}</text>
+        </view>
+      </view>
+    </scroll-view>
+  </view>
+
+  <view class="card-flat fade-in">
+    <text class="section-title serif">来源与说明</text>
+    <text class="fine">出生数、预期寿命、死亡率：UN World Population Prospects 2024（Medium）。</text>
+    <text class="fine">GDP、城镇化、教育、就业：World Bank World Development Indicators。</text>
+    <text class="fine">中国台湾地区、香港特别行政区、澳门特别行政区因数据口径与合规原因未纳入抽取。</text>
+    <text class="fine">数据版本 {{version}} · 生成于 {{generatedAt}}。</text>
+    <view class="source" wx:for="{{sources}}" wx:key="name">
+      <text class="source-name">{{item.name}}</text>
+      <text class="fine">{{item.url}}</text>
+    </view>
+  </view>
+
+  <view wx:if="{{selected}}" class="sheet-mask" bindtap="closeDetail"></view>
+  <view wx:if="{{selected}}" class="sheet" catchtap="noop">
+    <view class="sheet-handle"></view>
+    <text class="eyebrow">{{selected.iso}} · {{selected.income}}</text>
+    <text class="sheet-title serif">{{selected.name}}</text>
+    <text class="fine">{{selected.nameEn}} · {{selected.region}}</text>
+    <text class="fine">以下指标为 2026 年快照。</text>
+
+    <view class="detail-grid">
+      <view class="detail" wx:for="{{selected.metrics}}" wx:key="label">
+        <text class="lbl">{{item.label}}</text>
+        <text class="val">{{item.value}}</text>
+        <text class="fine">{{item.note}}</text>
+      </view>
+    </view>
+
+    <view class="detail-facts">
+      <text>{{selected.birthsLabel}} {{selected.births}}</text>
+      <text>人口 {{selected.population}}</text>
+    </view>
+    <text class="fine">这些数字只描述这个国家/地区的平均水平，不预测任何个人。</text>
+  </view>
+</view>

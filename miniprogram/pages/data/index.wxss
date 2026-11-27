@@ -1,0 +1,191 @@
+.data-page {
+  padding-top: 26rpx;
+}
+
+.head {
+  margin-bottom: 26rpx;
+}
+
+.title {
+  display: block;
+  margin-top: 10rpx;
+  font-size: 56rpx;
+}
+
+.subtitle {
+  display: block;
+  margin-top: 12rpx;
+}
+
+.totals {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  gap: 12rpx;
+  margin-bottom: 22rpx;
+}
+
+.total {
+  display: flex;
+  flex-direction: column;
+  gap: 4rpx;
+}
+
+.lbl {
+  font-size: 20rpx;
+  letter-spacing: 0.08em;
+  color: var(--muted);
+}
+
+.val {
+  font-size: 27rpx;
+  font-weight: 600;
+}
+
+.chips {
+  display: flex;
+  gap: 14rpx;
+  margin-bottom: 22rpx;
+}
+
+.section-title {
+  display: block;
+  font-size: 30rpx;
+  font-weight: 600;
+  margin-bottom: 14rpx;
+}
+
+.top-row {
+  display: flex;
+  align-items: center;
+  gap: 18rpx;
+  padding: 14rpx 0;
+}
+
+.rank {
+  width: 30rpx;
+  flex: none;
+  font-size: 23rpx;
+  color: var(--muted);
+}
+
+.top-main {
+  flex: 1;
+}
+
+.top-name {
+  font-size: 26rpx;
+}
+
+.top-pct {
+  font-size: 24rpx;
+  color: var(--ink-soft);
+}
+
+.track {
+  height: 8rpx;
+  margin-top: 10rpx;
+  border-radius: 999rpx;
+  background: var(--paper-3);
+  overflow: hidden;
+}
+
+.fill {
+  height: 100%;
+  border-radius: 999rpx;
+  background: var(--accent);
+}
+
+.search {
+  height: 80rpx;
+  margin: 8rpx 0 18rpx;
+  padding: 0 24rpx;
+  border: 1rpx solid var(--line);
+  border-radius: 18rpx;
+  background: var(--paper-2);
+  font-size: 26rpx;
+}
+
+.search-placeholder {
+  color: var(--muted);
+}
+
+.country-list {
+  height: 820rpx;
+}
+
+.country-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 16rpx 0;
+  border-top: 1rpx solid var(--line);
+}
+
+.country-left {
+  display: flex;
+  align-items: baseline;
+  gap: 10rpx;
+}
+
+.country-name {
+  font-size: 26rpx;
+}
+
+.country-iso {
+  font-size: 19rpx;
+  letter-spacing: 0.1em;
+  color: var(--muted);
+}
+
+.country-right {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 2rpx;
+}
+
+.country-birth {
+  font-size: 24rpx;
+  color: var(--ink-soft);
+}
+
+.source {
+  margin-top: 14rpx;
+  padding-top: 14rpx;
+  border-top: 1rpx solid var(--line);
+}
+
+.source-name {
+  display: block;
+  font-size: 23rpx;
+  color: var(--ink);
+}
+
+.detail-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 22rpx 24rpx;
+  margin: 30rpx 0 18rpx;
+}
+
+.detail {
+  display: flex;
+  flex-direction: column;
+  gap: 3rpx;
+}
+
+.detail-facts {
+  display: flex;
+  gap: 24rpx;
+  padding: 18rpx 0;
+  border-top: 1rpx solid var(--line);
+  border-bottom: 1rpx solid var(--line);
+  font-size: 24rpx;
+  color: var(--ink-soft);
+}
+
+.sheet-title {
+  display: block;
+  margin-top: 8rpx;
+  font-size: 40rpx;
+}

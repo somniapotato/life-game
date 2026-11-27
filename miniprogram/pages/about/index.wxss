@@ -1,0 +1,64 @@
+.about-page {
+  padding-top: 26rpx;
+}
+
+.head {
+  margin-bottom: 26rpx;
+}
+
+.title {
+  display: block;
+  margin-top: 10rpx;
+  font-size: 56rpx;
+}
+
+.subtitle {
+  display: block;
+  margin-top: 12rpx;
+}
+
+.section {
+  margin-bottom: 20rpx;
+}
+
+.section-title {
+  display: block;
+  font-size: 30rpx;
+  font-weight: 600;
+  margin-bottom: 12rpx;
+}
+
+.body {
+  display: block;
+  margin-bottom: 12rpx;
+  font-size: 26rpx;
+  line-height: 1.78;
+  color: var(--ink-soft);
+}
+
+.source {
+  margin-top: 12rpx;
+  padding-top: 12rpx;
+  border-top: 1rpx solid var(--line);
+}
+
+.source-name {
+  display: block;
+  font-size: 23rpx;
+  color: var(--ink);
+}
+
+.back {
+  margin: 18rpx 0 16rpx;
+}
+
+.center {
+  display: block;
+  text-align: center;
+}
+
+.privacy-link {
+  margin-top: 14rpx;
+  font-size: 24rpx;
+  color: var(--accent);
+}

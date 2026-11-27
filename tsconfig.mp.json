@@ -1,0 +1,17 @@
+{
+  "extends": "./tsconfig.json",
+  "compilerOptions": {
+    "noEmit": false,
+    "outDir": "miniprogram",
+    "rootDir": "miniprogram",
+    "module": "CommonJS",
+    "moduleResolution": "Node",
+    "target": "ES2018",
+    "sourceMap": false,
+    "declaration": false,
+    "removeComments": false,
+    "types": ["wechat-miniprogram"]
+  },
+  "include": ["miniprogram/**/*.ts"],
+  "exclude": ["node_modules", "tests", "scripts", "data-src"]
+}

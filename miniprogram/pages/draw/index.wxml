@@ -1,0 +1,54 @@
+<view class="page draw-page">
+  <view wx:if="{{stage === 'roulette'}}" class="roulette fade-in">
+    <text class="eyebrow">正在抽取出生地</text>
+    <view class="roulette-window">
+      <text class="roulette-name serif">{{spinName}}</text>
+    </view>
+    <view class="roulette-line"></view>
+    <text class="fine">按出生数加权 · 同一 seed 可以复现</text>
+    <text class="seed-label">SEED {{seedDisplay}}</text>
+  </view>
+
+  <view wx:else class="certificate-wrap fade-in">
+    <view class="certificate">
+      <view class="cert-head">
+        <text class="cert-brand serif">另一种人生</text>
+        <text class="cert-label">出生证明</text>
+      </view>
+
+      <view class="cert-country serif">{{country}}</view>
+      <view class="cert-iso">{{iso}}</view>
+
+      <view class="cert-grid">
+        <view class="cert-item">
+          <text class="lbl">出生年份</text>
+          <text class="val numeric">{{year}}</text>
+        </view>
+        <view class="cert-item">
+          <text class="lbl">性别</text>
+          <text class="val">{{sexLabel}}</text>
+        </view>
+        <view class="cert-item">
+          <text class="lbl">出生地</text>
+          <text class="val">{{urbanLabel}}</text>
+        </view>
+        <view class="cert-item">
+          <text class="lbl">抽中概率</text>
+          <text class="val numeric">{{probability}}</text>
+        </view>
+      </view>
+
+      <view class="cert-stamp">EL {{year}}</view>
+      <view class="cert-seed">SEED · {{seedDisplay}}</view>
+    </view>
+
+    <view class="cert-actions">
+      <button class="btn btn-primary" bindtap="startLife">开始人生</button>
+      <view class="row gap-16">
+        <button class="btn btn-ghost" bindtap="again">换一个</button>
+        <button class="btn btn-ghost" bindtap="backHome">回首页</button>
+      </view>
+    </view>
+    <text class="fine center">这只是一次虚构的抽签，不会预测任何真实命运。</text>
+  </view>
+</view>

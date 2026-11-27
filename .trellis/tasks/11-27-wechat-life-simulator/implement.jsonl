@@ -1,0 +1,5 @@
+{"file": ".trellis/tasks/11-27-wechat-life-simulator/research/reference-analysis.md", "reason": "参考产品的机制、数据结构、页面流转与小程序适配结论；实现时作为行为基线，避免臆造玩法。"}
+{"file": ".trellis/spec/frontend/miniprogram-guidelines.md", "reason": "本项目的原生小程序、引擎确定性、数据管线、组件样式隔离、存档与分享约定。"}
+{"file": ".trellis/spec/guides/cross-layer-thinking-guide.md", "reason": "引擎（纯 TS）→ 数据 → 小程序渲染/存档跨层数据流，先想清契约再写代码。"}
+{"file": ".trellis/spec/guides/code-reuse-thinking-guide.md", "reason": "引擎纯函数与 UI 组件复用边界，避免页面层复制结算逻辑。"}
+{"file": ".trellis/spec/frontend/type-safety.md", "reason": "项目使用 strict TypeScript，引擎状态与事件 schema 需要类型约束。"}

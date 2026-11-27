@@ -1,0 +1,1381 @@
+[
+  {
+    "seed": "golden-001",
+    "settings": {
+      "era": "today",
+      "weighting": "births",
+      "minutes": 60
+    },
+    "country": "RUS",
+    "name": "伊琳娜 索科洛夫",
+    "sex": "female",
+    "urban": false,
+    "birthYear": 2026,
+    "age": 87.75,
+    "cause": "illness",
+    "education": "primary",
+    "career": "services",
+    "worth": 836652,
+    "income": 18479,
+    "events": [
+      [
+        "temperament",
+        2,
+        1
+      ],
+      [
+        "hobby",
+        2,
+        1
+      ],
+      [
+        "school",
+        0,
+        1
+      ],
+      [
+        "friend",
+        1,
+        1
+      ],
+      [
+        "pet",
+        1,
+        1
+      ],
+      [
+        "exam",
+        2,
+        1
+      ],
+      [
+        "smoking",
+        2,
+        1
+      ],
+      [
+        "path",
+        2,
+        1
+      ],
+      [
+        "military",
+        0,
+        0
+      ],
+      [
+        "firstJob",
+        2,
+        1
+      ],
+      [
+        "firstRejection",
+        2,
+        1
+      ],
+      [
+        "love",
+        2,
+        1
+      ],
+      [
+        "home",
+        0,
+        1
+      ],
+      [
+        "child",
+        1,
+        1
+      ],
+      [
+        "promotion",
+        1,
+        1
+      ],
+      [
+        "disaster",
+        0,
+        1
+      ],
+      [
+        "retrain",
+        2,
+        1
+      ],
+      [
+        "illness",
+        1,
+        0
+      ],
+      [
+        "careParent",
+        2,
+        1
+      ],
+      [
+        "checkup",
+        0,
+        1
+      ],
+      [
+        "retirement",
+        1,
+        1
+      ],
+      [
+        "community",
+        1,
+        1
+      ],
+      [
+        "pension",
+        0,
+        0
+      ],
+      [
+        "mobility",
+        0,
+        0
+      ],
+      [
+        "legacy",
+        1,
+        1
+      ],
+      [
+        "lateCare",
+        0,
+        1
+      ]
+    ]
+  },
+  {
+    "seed": "golden-002",
+    "settings": {
+      "era": "past",
+      "weighting": "births",
+      "minutes": 60
+    },
+    "country": "IND",
+    "name": "卡维娅 奈尔",
+    "sex": "female",
+    "urban": true,
+    "birthYear": 1986,
+    "age": 1,
+    "cause": "childhood",
+    "education": "noSchool",
+    "career": "noJob",
+    "worth": 0,
+    "income": 0,
+    "events": []
+  },
+  {
+    "seed": "golden-003",
+    "settings": {
+      "era": "future",
+      "weighting": "births",
+      "minutes": 60
+    },
+    "country": "ETH",
+    "name": "拉赫尔 特斯法耶",
+    "sex": "female",
+    "urban": false,
+    "birthYear": 2066,
+    "age": 78.75,
+    "cause": "later",
+    "education": "primary",
+    "career": "outside",
+    "worth": 33211,
+    "income": 1634,
+    "events": [
+      [
+        "temperament",
+        1,
+        1
+      ],
+      [
+        "hobby",
+        0,
+        1
+      ],
+      [
+        "school",
+        1,
+        1
+      ],
+      [
+        "friend",
+        0,
+        1
+      ],
+      [
+        "pet",
+        0,
+        1
+      ],
+      [
+        "exam",
+        0,
+        1
+      ],
+      [
+        "smoking",
+        1,
+        1
+      ],
+      [
+        "path",
+        2,
+        1
+      ],
+      [
+        "military",
+        1,
+        1
+      ],
+      [
+        "firstJob",
+        2,
+        0
+      ],
+      [
+        "firstRejection",
+        2,
+        1
+      ],
+      [
+        "love",
+        2,
+        1
+      ],
+      [
+        "home",
+        0,
+        1
+      ],
+      [
+        "debt",
+        1,
+        1
+      ],
+      [
+        "child",
+        1,
+        1
+      ],
+      [
+        "promotion",
+        2,
+        1
+      ],
+      [
+        "business",
+        0,
+        0
+      ],
+      [
+        "disaster",
+        2,
+        0
+      ],
+      [
+        "retrain",
+        2,
+        1
+      ],
+      [
+        "illness",
+        0,
+        1
+      ],
+      [
+        "careParent",
+        2,
+        1
+      ],
+      [
+        "checkup",
+        2,
+        1
+      ],
+      [
+        "retirement",
+        0,
+        1
+      ],
+      [
+        "community",
+        0,
+        1
+      ],
+      [
+        "pension",
+        2,
+        1
+      ],
+      [
+        "mobility",
+        1,
+        1
+      ],
+      [
+        "legacy",
+        1,
+        1
+      ]
+    ]
+  },
+  {
+    "seed": "golden-004",
+    "settings": {
+      "era": "today",
+      "weighting": "population",
+      "minutes": 30
+    },
+    "country": "CAN",
+    "name": "埃利奥特 里德",
+    "sex": "male",
+    "urban": true,
+    "birthYear": 2026,
+    "age": 86.5,
+    "cause": "later",
+    "education": "tertiary",
+    "career": "industry",
+    "worth": 2016051,
+    "income": 49150,
+    "events": [
+      [
+        "temperament",
+        1,
+        1
+      ],
+      [
+        "hobby",
+        1,
+        1
+      ],
+      [
+        "school",
+        2,
+        1
+      ],
+      [
+        "friend",
+        2,
+        1
+      ],
+      [
+        "pet",
+        1,
+        1
+      ],
+      [
+        "exam",
+        1,
+        1
+      ],
+      [
+        "smoking",
+        2,
+        1
+      ],
+      [
+        "path",
+        0,
+        1
+      ],
+      [
+        "field",
+        1,
+        1
+      ],
+      [
+        "military",
+        2,
+        1
+      ],
+      [
+        "firstJob",
+        1,
+        1
+      ],
+      [
+        "firstRejection",
+        2,
+        1
+      ],
+      [
+        "love",
+        1,
+        0
+      ],
+      [
+        "home",
+        1,
+        1
+      ],
+      [
+        "child",
+        0,
+        1
+      ],
+      [
+        "promotion",
+        0,
+        0
+      ],
+      [
+        "business",
+        2,
+        1
+      ],
+      [
+        "disaster",
+        1,
+        0
+      ],
+      [
+        "retrain",
+        1,
+        1
+      ],
+      [
+        "illness",
+        0,
+        1
+      ],
+      [
+        "careParent",
+        0,
+        0
+      ],
+      [
+        "checkup",
+        1,
+        1
+      ],
+      [
+        "launchChild",
+        1,
+        0
+      ],
+      [
+        "retirement",
+        2,
+        1
+      ],
+      [
+        "community",
+        1,
+        1
+      ],
+      [
+        "pension",
+        1,
+        1
+      ],
+      [
+        "mobility",
+        2,
+        1
+      ],
+      [
+        "legacy",
+        0,
+        1
+      ],
+      [
+        "lateCare",
+        2,
+        0
+      ]
+    ]
+  },
+  {
+    "seed": "golden-005",
+    "settings": {
+      "era": "any",
+      "weighting": "births",
+      "minutes": 90
+    },
+    "country": "IDN",
+    "name": "阿里夫 萨普特拉",
+    "sex": "male",
+    "urban": false,
+    "birthYear": 1986,
+    "age": 84,
+    "cause": "later",
+    "education": "tertiary",
+    "career": "services",
+    "worth": 373626,
+    "income": 10059,
+    "events": [
+      [
+        "temperament",
+        1,
+        1
+      ],
+      [
+        "hobby",
+        0,
+        1
+      ],
+      [
+        "school",
+        0,
+        1
+      ],
+      [
+        "friend",
+        2,
+        1
+      ],
+      [
+        "pet",
+        1,
+        1
+      ],
+      [
+        "exam",
+        0,
+        1
+      ],
+      [
+        "smoking",
+        2,
+        1
+      ],
+      [
+        "path",
+        0,
+        1
+      ],
+      [
+        "field",
+        2,
+        1
+      ],
+      [
+        "military",
+        0,
+        1
+      ],
+      [
+        "firstJob",
+        2,
+        1
+      ],
+      [
+        "firstRejection",
+        1,
+        1
+      ],
+      [
+        "love",
+        1,
+        1
+      ],
+      [
+        "home",
+        2,
+        1
+      ],
+      [
+        "child",
+        0,
+        1
+      ],
+      [
+        "promotion",
+        2,
+        1
+      ],
+      [
+        "disaster",
+        0,
+        1
+      ],
+      [
+        "retrain",
+        1,
+        0
+      ],
+      [
+        "relationship",
+        2,
+        1
+      ],
+      [
+        "illness",
+        2,
+        0
+      ],
+      [
+        "careParent",
+        2,
+        1
+      ],
+      [
+        "checkup",
+        0,
+        1
+      ],
+      [
+        "launchChild",
+        0,
+        1
+      ],
+      [
+        "retirement",
+        2,
+        1
+      ],
+      [
+        "community",
+        2,
+        1
+      ],
+      [
+        "pension",
+        2,
+        1
+      ],
+      [
+        "mobility",
+        2,
+        1
+      ],
+      [
+        "legacy",
+        2,
+        1
+      ],
+      [
+        "lateCare",
+        2,
+        1
+      ]
+    ]
+  },
+  {
+    "seed": "golden-006",
+    "settings": {
+      "era": "today",
+      "weighting": "births",
+      "minutes": 60
+    },
+    "country": "PAK",
+    "name": "哈姆扎 马利克",
+    "sex": "male",
+    "urban": false,
+    "birthYear": 2026,
+    "age": 69.75,
+    "cause": "later",
+    "education": "tertiary",
+    "career": "industry",
+    "worth": 189957,
+    "income": 6284,
+    "events": [
+      [
+        "temperament",
+        1,
+        1
+      ],
+      [
+        "hobby",
+        1,
+        1
+      ],
+      [
+        "school",
+        2,
+        1
+      ],
+      [
+        "friend",
+        2,
+        1
+      ],
+      [
+        "pet",
+        1,
+        1
+      ],
+      [
+        "exam",
+        2,
+        1
+      ],
+      [
+        "smoking",
+        1,
+        1
+      ],
+      [
+        "path",
+        0,
+        1
+      ],
+      [
+        "field",
+        2,
+        1
+      ],
+      [
+        "military",
+        0,
+        1
+      ],
+      [
+        "firstJob",
+        1,
+        1
+      ],
+      [
+        "firstRejection",
+        2,
+        1
+      ],
+      [
+        "love",
+        1,
+        1
+      ],
+      [
+        "home",
+        2,
+        1
+      ],
+      [
+        "child",
+        0,
+        1
+      ],
+      [
+        "promotion",
+        0,
+        0
+      ],
+      [
+        "business",
+        1,
+        1
+      ],
+      [
+        "disaster",
+        0,
+        1
+      ],
+      [
+        "retrain",
+        2,
+        1
+      ],
+      [
+        "relationship",
+        0,
+        1
+      ],
+      [
+        "illness",
+        0,
+        1
+      ],
+      [
+        "careParent",
+        1,
+        1
+      ],
+      [
+        "checkup",
+        2,
+        1
+      ],
+      [
+        "launchChild",
+        0,
+        1
+      ],
+      [
+        "retirement",
+        0,
+        1
+      ],
+      [
+        "community",
+        2,
+        1
+      ],
+      [
+        "pension",
+        2,
+        1
+      ]
+    ]
+  },
+  {
+    "seed": "golden-007",
+    "settings": {
+      "era": "past",
+      "weighting": "population",
+      "minutes": 60
+    },
+    "country": "THA",
+    "name": "阿提 猜亚",
+    "sex": "male",
+    "urban": false,
+    "birthYear": 1986,
+    "age": 51.75,
+    "cause": "illness",
+    "education": "tertiary",
+    "career": "services",
+    "worth": 235483,
+    "income": 19742,
+    "events": [
+      [
+        "temperament",
+        1,
+        1
+      ],
+      [
+        "hobby",
+        0,
+        1
+      ],
+      [
+        "school",
+        2,
+        1
+      ],
+      [
+        "friend",
+        2,
+        1
+      ],
+      [
+        "pet",
+        2,
+        1
+      ],
+      [
+        "exam",
+        0,
+        1
+      ],
+      [
+        "smoking",
+        0,
+        1
+      ],
+      [
+        "path",
+        0,
+        1
+      ],
+      [
+        "field",
+        2,
+        1
+      ],
+      [
+        "military",
+        2,
+        1
+      ],
+      [
+        "firstJob",
+        2,
+        1
+      ],
+      [
+        "firstRejection",
+        1,
+        1
+      ],
+      [
+        "love",
+        2,
+        1
+      ],
+      [
+        "quitSmoking",
+        0,
+        0
+      ],
+      [
+        "home",
+        2,
+        1
+      ],
+      [
+        "child",
+        0,
+        1
+      ],
+      [
+        "promotion",
+        1,
+        1
+      ],
+      [
+        "disaster",
+        0,
+        1
+      ],
+      [
+        "retrain",
+        1,
+        1
+      ],
+      [
+        "illness",
+        1,
+        1
+      ],
+      [
+        "careParent",
+        1,
+        1
+      ],
+      [
+        "checkup",
+        0,
+        0
+      ],
+      [
+        "launchChild",
+        2,
+        1
+      ]
+    ]
+  },
+  {
+    "seed": "golden-008",
+    "settings": {
+      "era": "future",
+      "weighting": "births",
+      "minutes": 30
+    },
+    "country": "GEO",
+    "name": "安德烈 伊万诺夫",
+    "sex": "male",
+    "urban": true,
+    "birthYear": 2066,
+    "age": 54.5,
+    "cause": "later",
+    "education": "secondary",
+    "career": "services",
+    "worth": 365547,
+    "income": 23601,
+    "events": [
+      [
+        "temperament",
+        0,
+        1
+      ],
+      [
+        "hobby",
+        2,
+        1
+      ],
+      [
+        "school",
+        0,
+        1
+      ],
+      [
+        "friend",
+        1,
+        1
+      ],
+      [
+        "pet",
+        2,
+        1
+      ],
+      [
+        "exam",
+        0,
+        1
+      ],
+      [
+        "smoking",
+        1,
+        1
+      ],
+      [
+        "path",
+        1,
+        1
+      ],
+      [
+        "military",
+        2,
+        1
+      ],
+      [
+        "firstJob",
+        2,
+        1
+      ],
+      [
+        "firstRejection",
+        2,
+        1
+      ],
+      [
+        "love",
+        2,
+        1
+      ],
+      [
+        "home",
+        1,
+        1
+      ],
+      [
+        "child",
+        2,
+        1
+      ],
+      [
+        "promotion",
+        1,
+        1
+      ],
+      [
+        "disaster",
+        1,
+        1
+      ],
+      [
+        "retrain",
+        0,
+        1
+      ],
+      [
+        "illness",
+        0,
+        1
+      ],
+      [
+        "careParent",
+        1,
+        1
+      ],
+      [
+        "checkup",
+        2,
+        1
+      ]
+    ]
+  },
+  {
+    "seed": "golden-009",
+    "settings": {
+      "era": "any",
+      "weighting": "population",
+      "minutes": 60
+    },
+    "country": "EGY",
+    "name": "优素福 哈桑",
+    "sex": "male",
+    "urban": true,
+    "birthYear": 2026,
+    "age": 62,
+    "cause": "later",
+    "education": "secondary",
+    "career": "outside",
+    "worth": 398177,
+    "income": 8719,
+    "events": [
+      [
+        "temperament",
+        1,
+        1
+      ],
+      [
+        "hobby",
+        1,
+        1
+      ],
+      [
+        "school",
+        0,
+        1
+      ],
+      [
+        "friend",
+        2,
+        1
+      ],
+      [
+        "pet",
+        2,
+        1
+      ],
+      [
+        "exam",
+        2,
+        1
+      ],
+      [
+        "smoking",
+        2,
+        1
+      ],
+      [
+        "path",
+        1,
+        1
+      ],
+      [
+        "military",
+        2,
+        1
+      ],
+      [
+        "firstJob",
+        2,
+        0
+      ],
+      [
+        "firstRejection",
+        1,
+        1
+      ],
+      [
+        "love",
+        1,
+        1
+      ],
+      [
+        "home",
+        0,
+        0
+      ],
+      [
+        "debt",
+        2,
+        1
+      ],
+      [
+        "child",
+        0,
+        1
+      ],
+      [
+        "promotion",
+        2,
+        0
+      ],
+      [
+        "business",
+        1,
+        1
+      ],
+      [
+        "disaster",
+        1,
+        1
+      ],
+      [
+        "retrain",
+        2,
+        1
+      ],
+      [
+        "relationship",
+        2,
+        1
+      ],
+      [
+        "illness",
+        2,
+        0
+      ],
+      [
+        "careParent",
+        0,
+        1
+      ],
+      [
+        "checkup",
+        2,
+        1
+      ],
+      [
+        "launchChild",
+        2,
+        1
+      ],
+      [
+        "retirement",
+        1,
+        1
+      ],
+      [
+        "community",
+        1,
+        1
+      ]
+    ]
+  },
+  {
+    "seed": "golden-010",
+    "settings": {
+      "era": "today",
+      "weighting": "births",
+      "minutes": 30
+    },
+    "country": "NER",
+    "name": "阿米娜 门萨",
+    "sex": "female",
+    "urban": true,
+    "birthYear": 2026,
+    "age": 73.5,
+    "cause": "illness",
+    "education": "tertiary",
+    "career": "industry",
+    "worth": 38566,
+    "income": 1367,
+    "events": [
+      [
+        "temperament",
+        0,
+        1
+      ],
+      [
+        "hobby",
+        1,
+        1
+      ],
+      [
+        "school",
+        2,
+        1
+      ],
+      [
+        "friend",
+        0,
+        1
+      ],
+      [
+        "pet",
+        2,
+        1
+      ],
+      [
+        "exam",
+        2,
+        1
+      ],
+      [
+        "smoking",
+        0,
+        1
+      ],
+      [
+        "path",
+        0,
+        1
+      ],
+      [
+        "field",
+        0,
+        1
+      ],
+      [
+        "military",
+        1,
+        1
+      ],
+      [
+        "firstJob",
+        1,
+        0
+      ],
+      [
+        "firstRejection",
+        0,
+        0
+      ],
+      [
+        "love",
+        0,
+        0
+      ],
+      [
+        "quitSmoking",
+        1,
+        0
+      ],
+      [
+        "home",
+        1,
+        1
+      ],
+      [
+        "child",
+        1,
+        1
+      ],
+      [
+        "promotion",
+        0,
+        1
+      ],
+      [
+        "business",
+        2,
+        1
+      ],
+      [
+        "disaster",
+        0,
+        1
+      ],
+      [
+        "retrain",
+        1,
+        0
+      ],
+      [
+        "illness",
+        0,
+        0
+      ],
+      [
+        "careParent",
+        0,
+        0
+      ],
+      [
+        "checkup",
+        1,
+        0
+      ],
+      [
+        "retirement",
+        0,
+        1
+      ],
+      [
+        "community",
+        0,
+        1
+      ],
+      [
+        "pension",
+        0,
+        0
+      ],
+      [
+        "mobility",
+        0,
+        0
+      ]
+    ]
+  }
+]

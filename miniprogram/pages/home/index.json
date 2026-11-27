@@ -1,0 +1,6 @@
+{
+  "navigationBarTitleText": "另一种人生",
+  "usingComponents": {
+    "globe": "/components/globe/index"
+  }
+}

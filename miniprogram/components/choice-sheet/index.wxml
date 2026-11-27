@@ -1,0 +1,45 @@
+<block wx:if="{{visible && event.title}}">
+  <view class="sheet-mask"></view>
+  <view class="sheet">
+    <view class="sheet-handle"></view>
+    <view class="row-between">
+      <text class="eyebrow">决策 · {{event.age}} 岁</text>
+      <text class="tag">{{event.metricLabel}}</text>
+    </view>
+    <text class="sheet-title serif">{{event.title}}</text>
+    <text class="sheet-story">{{event.story}}</text>
+    <view wx:if="{{event.metricText}}" class="event-context">
+      <text class="event-context-label">{{event.metricLabel}}</text>
+      <text class="event-context-value">{{event.metricText}}</text>
+    </view>
+
+    <view class="options">
+      <view
+        class="option"
+        wx:for="{{event.options}}"
+        wx:key="index"
+        data-index="{{item.index}}"
+        bindtap="onChoose"
+      >
+        <view class="option-head">
+          <text class="option-number">{{item.index + 1}}</text>
+          <text class="option-label">{{item.label}}</text>
+          <text class="option-odds numeric">{{item.odds}}%</text>
+        </view>
+        <text class="option-effects" wx:if="{{item.effects}}">{{item.effects}}</text>
+        <text class="option-failure" wx:if="{{item.failureEffects}}">失败：{{item.failureEffects}}</text>
+        <text class="option-offer" wx:if="{{item.income}}">{{item.income}}</text>
+        <text class="option-cost" wx:if="{{item.cost}}">{{item.cost}}</text>
+      </view>
+    </view>
+
+    <view class="auto-row" bindtap="onToggleAuto">
+      <view class="auto-dot {{event.auto ? 'on' : ''}}"></view>
+      <text>{{event.auto ? '自动选择已开启，倒计时中' : '开启自动选择'}}</text>
+    </view>
+    <view class="auto-bar" wx:if="{{event.auto}}">
+      <view class="auto-fill" style="width: {{event.progress}}%;"></view>
+    </view>
+    <text class="fine">成功率由 seed、知识和已做选择决定。这是一段虚构的人生。</text>
+  </view>
+</block>

@@ -1,0 +1,51 @@
+<view class="page about-page">
+  <view class="head fade-in">
+    <text class="eyebrow">关于</text>
+    <text class="title serif">另一种人生</text>
+    <text class="subtitle">抽一个国家，从 0 岁走到人生终点。不是预言，是一段可以回看的虚构人生。</text>
+  </view>
+
+  <view class="card-flat section fade-in">
+    <text class="section-title serif">怎么抽</text>
+    <text class="body">每个新生儿拥有相同的抽取概率。把 2026 年全球预计出生的 {{includedBirths}} 个新生儿按国家排成一条长队，随机抽一个位置，落在哪个国家，就出生在哪里。出生数越多的国家，被抽中的次数越多。</text>
+    <text class="body">你可以选 1986、2026、2066，或者让 seed 决定。时代会改变出生权重与预期寿命，但不会改变其他国家的背景指标。</text>
+  </view>
+
+  <view class="card-flat section fade-in">
+    <text class="section-title serif">怎么活</text>
+    <text class="body">出生后，人生按四分之一年推进。健康、幸福、知识、关系四项属性会随年龄、焦点和选择变化。遇到求学、工作、家庭、健康等节点时，人生会暂停，等你做一个选择。</text>
+    <text class="body">死亡由国家的生命表、你的健康、吸烟与慢性病共同决定。可能活到很老，也可能在很小的时候就结束。所有故事都是虚构的。</text>
+  </view>
+
+  <view class="card-flat section fade-in">
+    <text class="section-title serif">为什么同一个 seed 能复现</text>
+    <text class="body">抽签、姓名、家庭、事件和结果都由 seed 派生。同一个 seed、同一套设置、同一个数据版本，会得到同一段人生。分享链接会带上 seed 和你的选择序列，朋友打开后能看到同一段人生，而不是重新抽一次。</text>
+  </view>
+
+  <view class="card-flat section fade-in">
+    <text class="section-title serif">数据从哪里来</text>
+    <text class="body">出生数、人口、预期寿命、婴儿与五岁以下死亡率、生育率、出生性别比：UN World Population Prospects 2024（Medium）。</text>
+    <text class="body">人均 GDP（PPP）、城镇化、教育完成率、识字率、就业结构：World Bank World Development Indicators。</text>
+    <text class="body">覆盖 {{countries}} 个国家/地区，2026 年覆盖 {{coverage}} 的全球出生。缺失指标用同区域、同收入组的中位数补齐，并在数据页标注。</text>
+    <view class="source" wx:for="{{sources}}" wx:key="name">
+      <text class="source-name">{{item.name}}</text>
+      <text class="fine">{{item.url}}</text>
+    </view>
+  </view>
+
+  <view class="card-flat section fade-in">
+    <text class="section-title serif">不做什么</text>
+    <text class="body">不预测任何真实个人的命运。国家平均值不能说明一个人的未来。这里出现死亡、疾病、贫富差距，是为了讲一个完整的人生，不是对任何国家、群体或个人的判断。</text>
+    <text class="body">不收集手机号、位置、通讯录。反思文字和存档只保存在你的手机上。生成分享图需要你授权保存到相册。</text>
+  </view>
+
+  <view class="card-flat section fade-in">
+    <text class="section-title serif">版本</text>
+    <text class="body">数据版本 {{version}} · 生成于 {{generatedAt}}。</text>
+    <text class="fine">如果发现数字或文案有问题，欢迎反馈。这个模拟器会持续修正。</text>
+    <view class="privacy-link" bindtap="goPrivacy">隐私保护指引 →</view>
+  </view>
+
+  <button class="btn btn-primary back" bindtap="goHome">回到首页</button>
+  <text class="fine center">一段虚构的人生，不是对真实命运的预测。</text>
+</view>

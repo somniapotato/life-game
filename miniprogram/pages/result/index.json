@@ -1,0 +1,7 @@
+{
+  "navigationBarTitleText": "这一生",
+  "usingComponents": {
+    "life-grid": "/components/life-grid/index",
+    "stat-bars": "/components/stat-bars/index"
+  }
+}

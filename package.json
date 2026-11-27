@@ -1,0 +1,32 @@
+{
+  "name": "life-game-miniprogram",
+  "version": "0.1.0",
+  "private": true,
+  "description": "微信小程序人生模拟器：加权抽取出生国，逐年推进并做人生选择。",
+  "scripts": {
+    "build:data": "tsx scripts/build-data.mts",
+    "typecheck": "tsc --noEmit -p tsconfig.json && tsc --noEmit -p tsconfig.scripts.json",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "gen:golden": "tsx scripts/gen-golden.mts",
+    "validate:mp": "tsx scripts/validate-miniprogram.mts",
+    "check": "npm run typecheck && npm run test && npm run validate:mp && npm run smoke:pages",
+    "smoke": "tsx scripts/smoke.mts",
+    "smoke:pages": "tsx scripts/smoke-pages.mts",
+    "build:mp": "npm run clean:mp && tsc -p tsconfig.mp.json",
+    "watch:mp": "tsc -p tsconfig.mp.json --watch",
+    "release:mp": "npm run check && npm run build:mp && REQUIRE_JS=1 npm run validate:mp",
+    "smoke:compiled": "SMOKE_COMPILED=1 tsx scripts/smoke-pages.mts",
+    "clean:mp": "node -e \"const fs=require('fs'),p=require('path');const walk=d=>fs.readdirSync(d,{withFileTypes:true}).forEach(e=>{const f=p.join(d,e.name);if(e.isDirectory())walk(f);else if(e.name.endsWith('.js'))fs.unlinkSync(f)});walk('miniprogram')\""
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.2",
+    "@types/wechat-miniprogram": "^3.4.8",
+    "i18n-iso-countries": "^7.14.0",
+    "miniprogram-automator": "^0.12.1",
+    "tsx": "^4.19.2",
+    "typescript": "^5.7.2",
+    "vitest": "^2.1.8",
+    "world-countries": "^5.1.0"
+  }
+}

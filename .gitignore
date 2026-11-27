@@ -1,0 +1,16 @@
+node_modules/
+data-src/
+dist/
+
+# Local AI / preview tooling metadata
+.claude/
+.clast/
+.workbuddy/
+*.genie
+
+# Trellis local runtime and session journals
+.trellis/.runtime/
+.trellis/workspace/
+
+*.log
+.DS_Store

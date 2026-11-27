@@ -1,0 +1,9 @@
+{
+  "navigationBarTitleText": "人生",
+  "usingComponents": {
+    "scene": "/components/scene/index",
+    "stat-bars": "/components/stat-bars/index",
+    "choice-sheet": "/components/choice-sheet/index",
+    "reflection-sheet": "/components/reflection-sheet/index"
+  }
+}

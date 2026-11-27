@@ -1,0 +1,40 @@
+<view class="page privacy-page">
+  <view class="head fade-in">
+    <text class="eyebrow">隐私</text>
+    <text class="title serif">隐私保护指引</text>
+    <text class="subtitle">这份指引说明「另一种人生」会处理哪些信息，以及它们留在哪里。</text>
+  </view>
+
+  <view class="card-flat section fade-in">
+    <text class="section-title serif">我们不收集什么</text>
+    <text class="body">不收集手机号、位置、通讯录、微信昵称、头像或其他身份信息。没有账号体系，也没有服务器端的个人数据。</text>
+  </view>
+
+  <view class="card-flat section fade-in">
+    <text class="section-title serif">留在手机上的内容</text>
+    <text class="body">人生存档、偏好设置和你在 5/15/30/50/70 岁写下的反思文字，只保存在本机的小程序缓存里。卸载小程序或清理缓存后，这些内容会丢失，我们无法帮你找回。</text>
+  </view>
+
+  <view class="card-flat section fade-in">
+    <text class="section-title serif">相册权限</text>
+    <text class="body">只有你点击「保存到相册」时，才会把生成的分享图写入相册。图片只在本机生成，不会上传到任何服务器。拒绝授权不影响其他功能。</text>
+  </view>
+
+  <view class="card-flat section fade-in">
+    <text class="section-title serif">分享链接里有什么</text>
+    <text class="body">分享链接包含随机种子、时代、权重、时长和你的选项序列，用于复现同一段人生。反思文字不会进入分享链接。</text>
+  </view>
+
+  <view class="card-flat section fade-in">
+    <text class="section-title serif">数据来源</text>
+    <text class="body">国家出生数、人口、预期寿命、死亡率和生育率来自 UN World Population Prospects 2024；GDP、城镇化、教育和就业来自 World Bank World Development Indicators。数据页会标注版本、年份与兜底方式。</text>
+  </view>
+
+  <view class="card-flat section fade-in">
+    <text class="section-title serif">免责声明</text>
+    <text class="body">每段人生都是虚构的，不是对任何真实个人命运的预测。国家平均值不能说明一个人的未来。</text>
+  </view>
+
+  <text class="fine updated">更新日期：2026-11-27</text>
+  <button class="btn btn-ghost back" bindtap="goHome">回到首页</button>
+</view>

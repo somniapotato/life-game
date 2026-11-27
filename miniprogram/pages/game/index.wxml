@@ -1,0 +1,151 @@
+<view class="page game-page">
+  <block wx:if="{{stage === 'dashboard'}}">
+    <view class="game-top fade-in">
+      <view class="age-block">
+        <text class="eyebrow">年龄</text>
+        <view class="age-row">
+          <text class="age-num serif numeric">{{age}}</text>
+          <text class="age-unit">岁</text>
+        </view>
+        <text class="year-line">{{year}} 年 · {{name}}</text>
+      </view>
+      <view class="controls">
+        <view class="ctrl" bindtap="cycleSpeed">{{speed}}x</view>
+        <view class="ctrl" bindtap="togglePause">{{pauseText}}</view>
+      </view>
+    </view>
+    <view class="pace-line">
+      <text class="fine">1 年约 {{paceText}} 秒 · {{paused ? '已暂停' : '自动推进中'}}</text>
+    </view>
+
+    <view class="scene-card fade-in">
+      <view class="scene-box">
+        <scene
+          class="scene-comp"
+          age="{{scene.age}}"
+          urban="{{scene.urban}}"
+          weather="{{scene.weather}}"
+          quintile="{{scene.quintile}}"
+          family="{{scene.family}}"
+        />
+      </view>
+      <view class="scene-caption">
+        <text class="tag">{{urbanLabel}}</text>
+        <text class="tag">{{country}} · {{year}}</text>
+      </view>
+    </view>
+
+    <view class="card-flat passport fade-in">
+      <view class="passport-head">
+        <text class="eyebrow">护照 · {{iso}}</text>
+        <text class="seed">{{seedUpper}}</text>
+      </view>
+      <view class="passport-main">
+        <view class="passport-mark serif">{{iso}}</view>
+        <view class="passport-info">
+          <text class="passport-name serif">{{name}}</text>
+          <text class="fine">{{country}} · {{sexLabel}} · {{urbanLabel}}</text>
+          <text class="fine">{{education}} · {{career}}</text>
+        </view>
+      </view>
+    </view>
+
+    <view class="card-flat stats-card fade-in">
+      <stat-bars stats="{{stats}}" />
+    </view>
+
+    <view class="focus-block fade-in">
+      <view class="row-between">
+        <text class="section-title serif">今年把力气放在哪里</text>
+        <text class="fine">每年结算一次</text>
+      </view>
+      <scroll-view scroll-x class="focus-scroll" enhanced show-scrollbar="{{false}}">
+        <view
+          class="focus-chip {{item.active ? 'active' : ''}}"
+          wx:for="{{focus}}"
+          wx:key="key"
+          data-key="{{item.key}}"
+          bindtap="onFocus"
+        >
+          <text class="focus-label">{{item.label}}</text>
+          <text class="focus-detail">{{item.detail}}</text>
+        </view>
+      </scroll-view>
+    </view>
+
+    <view class="finance card-flat fade-in">
+      <view class="fin-item">
+        <text class="lbl">净值</text>
+        <text class="val numeric">{{worth}}</text>
+      </view>
+      <view class="fin-item">
+        <text class="lbl">年收入</text>
+        <text class="val numeric">{{income}}</text>
+      </view>
+      <view class="fin-item">
+        <text class="lbl">国内收入百分位</text>
+        <text class="val numeric">{{countryRank}}%</text>
+      </view>
+      <view class="fin-item">
+        <text class="lbl">全球收入百分位</text>
+        <text class="val numeric">{{worldRank}}%</text>
+      </view>
+    </view>
+
+    <view class="family-block fade-in" wx:if="{{family.length}}">
+      <text class="section-title serif">身边的人</text>
+      <view class="family-row">
+        <view class="family-item" wx:for="{{family}}" wx:key="key">
+          <text class="family-name">{{item.name}}</text>
+          <text class="fine">{{item.label}} · {{item.age}} 岁</text>
+        </view>
+      </view>
+    </view>
+
+    <view class="record-block fade-in">
+      <view class="row-between">
+        <text class="section-title serif">人生记录</text>
+        <text class="fine">{{ageInt}} 岁</text>
+      </view>
+      <view class="record" wx:for="{{records}}" wx:key="key">
+        <text class="record-age numeric">{{item.age}}</text>
+        <text class="record-icon {{item.kind}}">{{item.icon}}</text>
+        <text class="record-text">{{item.text}}</text>
+      </view>
+    </view>
+  </block>
+
+  <block wx:else>
+    <view class="death fade-in">
+      <text class="eyebrow">人生结束</text>
+      <view class="death-row">
+        <text class="death-age serif numeric">{{deathAge}}</text>
+        <text class="death-unit">岁</text>
+      </view>
+      <text class="death-line">{{name}} · {{country}} · {{deathCause}}</text>
+
+      <view class="death-moments" wx:if="{{deathMoments.length}}">
+        <view class="death-moment" wx:for="{{deathMoments}}" wx:key="key">
+          <text class="dm-age numeric">{{item.age}} 岁</text>
+          <text class="dm-text">{{item.text}}</text>
+        </view>
+      </view>
+
+      <button class="btn btn-primary" bindtap="goResult">回望这一生</button>
+      <button class="btn btn-ghost" bindtap="goHome">回到首页</button>
+    </view>
+  </block>
+
+  <choice-sheet
+    visible="{{pending ? true : false}}"
+    event="{{pending}}"
+    bind:choose="onChoose"
+    bind:toggleauto="onToggleAuto"
+  />
+  <reflection-sheet
+    visible="{{reflection ? true : false}}"
+    age="{{reflection ? reflection.age : 0}}"
+    bind:submit="onReflectionSubmit"
+    bind:skip="onReflectionSkip"
+  />
+</view>

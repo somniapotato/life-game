@@ -1,0 +1,11 @@
+<view class="stats">
+  <view class="stat" wx:for="{{stats}}" wx:key="key">
+    <view class="stat-top">
+      <text class="stat-label">{{item.label}}</text>
+      <text class="stat-value numeric">{{item.value}}</text>
+    </view>
+    <view class="track">
+      <view class="fill" style="width: {{item.value}}%; background: {{item.color}};"></view>
+    </view>
+  </view>
+</view>

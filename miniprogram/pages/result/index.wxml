@@ -1,0 +1,151 @@
+<view class="page result-page">
+  <view class="result-hero fade-in">
+    <text class="eyebrow">你的一生</text>
+    <text class="result-country serif">{{country}}</text>
+    <view class="result-lifespan">
+      <text class="lifespan-num serif numeric">{{lifespan}}</text>
+      <text class="lifespan-unit">岁</text>
+    </view>
+    <text class="result-name">{{name}} · {{sexLabel}} · {{urbanLabel}}</text>
+    <text class="difference {{differenceGood ? 'good' : 'bad'}}">{{differenceText}}</text>
+    <text class="fine">离开的方式：{{deathCause}} · 这个国家的平均寿命 {{expectancy}} 岁 · {{birthYear}} 年出生</text>
+    <text class="fine">抽中概率 {{probability}}</text>
+  </view>
+
+  <view wx:if="{{earlyNote}}" class="early-note fade-in">
+    <text class="early-title">一段很短的人生</text>
+    <text class="early-text">{{earlyNote}}</text>
+  </view>
+
+  <view class="card-flat facts fade-in">
+    <view class="fact">
+      <text class="lbl">学历</text>
+      <text class="val">{{education}}</text>
+    </view>
+    <view class="fact">
+      <text class="lbl">职业</text>
+      <text class="val">{{career}}</text>
+    </view>
+    <view class="fact">
+      <text class="lbl">子女</text>
+      <text class="val">{{children}}</text>
+    </view>
+    <view class="fact">
+      <text class="lbl">伴侣</text>
+      <text class="val">{{partnerText}}</text>
+    </view>
+  </view>
+
+  <view wx:if="{{origin}}" class="origin-note fade-in">
+    <text class="eyebrow">你填写的真实出生国</text>
+    <text class="origin-text">{{origin.name}} · 平均寿命 {{origin.life}} 岁。这只是一个对照，不影响这次抽签。</text>
+  </view>
+
+  <view class="card-flat stats-card fade-in">
+    <stat-bars stats="{{stats}}" />
+  </view>
+
+  <view class="card-flat grid-card fade-in">
+    <view class="row-between">
+      <text class="section-title serif">人生方格</text>
+      <text class="fine">一年 52 周</text>
+    </view>
+    <view class="grid-box">
+      <life-grid class="grid-comp" death-age="{{lifespan}}" records="{{gridRecords}}" />
+    </view>
+    <view class="legend">
+      <view class="legend-item"><text class="dot lived"></text><text>活过的周</text></view>
+      <view class="legend-item"><text class="dot mark"></text><text>重要时刻</text></view>
+      <view class="legend-item"><text class="dot empty"></text><text>未到的周</text></view>
+    </view>
+  </view>
+
+  <view class="card-flat fade-in">
+    <view class="row-between">
+      <text class="section-title serif">时间线</text>
+      <text class="fine">{{timelineTotal}} 个时刻</text>
+    </view>
+    <view class="timeline">
+      <view class="tl-item" wx:for="{{timeline}}" wx:key="key">
+        <text class="tl-age numeric">{{item.age}}</text>
+        <text class="tl-icon {{item.kind}}">{{item.icon}}</text>
+        <text class="tl-text">{{item.text}}</text>
+      </view>
+    </view>
+    <view wx:if="{{timelineTotal > timeline.length}}" class="more" bindtap="toggleAll">
+      {{showAll ? '收起' : '展开全部'}}
+    </view>
+  </view>
+
+  <view wx:if="{{reflections.length}}" class="card-flat fade-in">
+    <text class="section-title serif">写给自己的几句话</text>
+    <text class="fine">这些字只保存在你的手机上，不会随分享链接传出去。</text>
+    <view class="reflection" wx:for="{{reflections}}" wx:key="age">
+      <text class="reflection-age numeric">{{item.age}} 岁</text>
+      <text class="reflection-text">{{item.text}}</text>
+    </view>
+  </view>
+
+  <view class="card-flat fade-in">
+    <view class="row-between" bindtap="toggleLedger">
+      <text class="section-title serif">年度流水</text>
+      <text class="fine">{{ledgerOpen ? '收起' : '展开'}}</text>
+    </view>
+    <view wx:if="{{ledgerOpen}}" class="ledger">
+      <view class="ledger-head">
+        <text>年龄</text><text>收入</text><text>支出</text><text>净值</text>
+      </view>
+      <scroll-view scroll-y class="ledger-scroll">
+        <view class="ledger-row" wx:for="{{ledger}}" wx:key="age">
+          <text class="numeric">{{item.age}}</text>
+          <text class="numeric">{{item.income}}</text>
+          <text class="numeric">{{item.expenses}}</text>
+          <text class="numeric">{{item.worth}}</text>
+        </view>
+      </scroll-view>
+    </view>
+  </view>
+
+  <view class="card-flat fade-in">
+    <text class="section-title serif">出生的地方</text>
+    <text class="fine">出生时代指标来自 WPP；经济与城镇化是 2026 年快照。这些数字是背景，不是命运的说明书。</text>
+    <view class="context-grid">
+      <view class="ctx-item" wx:for="{{context}}" wx:key="label">
+        <text class="lbl">{{item.label}}</text>
+        <text class="ctx-val">{{item.value}}</text>
+        <text class="fine">{{item.note}}</text>
+      </view>
+    </view>
+    <text class="fine source">数据：UN WPP 2024 / World Bank WDI · {{dataVersion}}</text>
+  </view>
+
+  <view class="share-card fade-in">
+    <text class="section-title serif">把这段人生带走</text>
+    <text class="fine">生成一张 750×1334 的分享图，保存到相册；也可以直接发给朋友。</text>
+    <view class="share-actions">
+      <button class="btn btn-accent" open-type="share">发给朋友试玩</button>
+    </view>
+    <view class="share-actions">
+      <button class="btn btn-primary" bindtap="generatePoster" loading="{{generating}}">生成分享图</button>
+      <button class="btn btn-ghost" bindtap="savePoster">{{saving ? '保存中…' : '保存到相册'}}</button>
+    </view>
+    <view class="share-actions">
+      <button class="btn btn-ghost" bindtap="again">再活一次</button>
+      <button class="btn btn-ghost" bindtap="goHome">回到首页</button>
+    </view>
+    <text class="fine center">朋友会看到同一段人生，点「再活一次」就能抽自己的。</text>
+    <text class="fine center">一段虚构的人生，不是对真实命运的预测。</text>
+  </view>
+
+  <canvas type="2d" id="poster-canvas" class="poster-canvas"></canvas>
+
+  <view wx:if="{{posterVisible}}" class="poster-mask" bindtap="closePoster">
+    <view class="poster-sheet" catchtap="noop">
+      <image class="poster-img" src="{{posterPath}}" mode="widthFix" />
+      <view class="poster-actions">
+        <button class="btn btn-primary" bindtap="savePoster" loading="{{saving}}">保存到相册</button>
+        <button class="btn btn-ghost" bindtap="closePoster">关闭</button>
+      </view>
+    </view>
+  </view>
+</view>
